@@ -18,7 +18,7 @@ https://in-progress.fcforum.net/chic
 
 
 ***
-Still to be translate... 
+**Still to be translate...** 
 
 Les réflexions se sont concentrées autour du corps comme support ou moyen d’exprimer une appartenance ou une différence. 
 Nous avons posé l’hypothèse qu’il existerait un langage universel corporel propre à l’humain. Les technologies pourraient nous aider à le desceller et les tampons à le matérialiser.  
