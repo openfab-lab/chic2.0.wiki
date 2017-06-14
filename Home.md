@@ -17,8 +17,9 @@ CHIC is based on a contributory and participatory ecosystem :
 ### [[Barcelone]]
 > **Printed bodies**  
 > “Technology embodiment, body making and digital handiworks Bodypainting and tattoos are probably the first aesthetic action of human being. They gathered practical functions, like camouflage or protection with the needs of culture identification of different social groups, marking the different stages though live of a person or defining social roles and status of individuals within a group.
-### [[StDenis]]
-### [[Bxl]]
-#### Mars
-#### Mai
+### [[StDenis]] (*to translate*)
+> **« Alimentons-nous » reste un défi !** 
+> Le workshop "Foodtracking" a pour objet de travailler le sujet de la promotion de la qualité alimentaire en lien avec des acteurs professionnels du domaine de l’éducation, de la santé et de l’agriculture (des artisans-semenciers…).  
+### [[Brussels]]
+
 ### [[Rome]]
